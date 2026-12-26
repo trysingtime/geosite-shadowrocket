@@ -1,0 +1,23 @@
+#!/bin/sh
+set -eu
+
+staged="$(git diff --cached --name-only --diff-filter=ACMR)"
+[ -z "$staged" ] && exit 0
+
+for f in $staged; do
+  [ "$f" = "scripts/pre-commit" ] && continue
+  [ "$f" = "scripts/test_sync.py" ] && continue
+  if git show ":$f" 2>/dev/null | grep -qE -i -- '(yui\.internal|yuifly\.top)'; then
+    echo "[pre-commit] ERROR: blocked personal domain in public repo file: $f"
+    exit 1
+  fi
+  if git show ":$f" 2>/dev/null | grep -qE -- '-----BEGIN [A-Z0-9 ]*PRIVATE KEY-----'; then
+    echo "[pre-commit] ERROR: blocked private key material in staged file: $f"
+    exit 1
+  fi
+done
+
+if command -v python3 >/dev/null 2>&1; then
+  PYTHONPYCACHEPREFIX=/tmp/geosite-sr-pycache python3 -m py_compile scripts/*.py
+  python3 scripts/test_sync.py
+fi

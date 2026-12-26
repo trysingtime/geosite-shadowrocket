@@ -1,0 +1,32 @@
+name: check
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile Python scripts
+        run: python3 -m py_compile scripts/*.py
+      - name: Run offline unit and rules-hygiene tests
+        run: python3 scripts/test_sync.py
+      - name: Scan for personal domains and private keys
+        run: |
+          if grep -rnE -i '(yui\.internal|yuifly\.top)' rules/ README.md scripts/sync.py; then
+            echo "ERROR: personal domain leaked into public repo"
+            exit 1
+          fi
+          if grep -rnE -- '-----BEGIN [A-Z0-9 ]*PRIVATE KEY-----' .; then
+            echo "ERROR: private key material detected"
+            exit 1
+          fi
