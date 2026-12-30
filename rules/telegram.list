@@ -1,6 +1,6 @@
 # Name: telegram
 # Source: MetaCubeX/meta-rules-dat@sing (geosite/telegram.json, geoip/telegram.json)
-# Rules: 33
+# Rules: 34
 # Skipped domain_regex: 0
 
 DOMAIN-SUFFIX,cdn-telegram.org
@@ -9,6 +9,7 @@ DOMAIN-SUFFIX,contest.com
 DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,graph.org
 DOMAIN-SUFFIX,quiz.directory
+DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,t.me
 DOMAIN-SUFFIX,tdesktop.com
 DOMAIN-SUFFIX,telega.one

@@ -1,6 +1,6 @@
 # Name: apple
 # Source: MetaCubeX/meta-rules-dat@sing (geosite/apple.json)
-# Rules: 1668
+# Rules: 1669
 # Skipped domain_regex: 0
 
 DOMAIN,a1.mzstatic.com
@@ -80,6 +80,7 @@ DOMAIN,cstat.apple.com
 DOMAIN,cstat.cdn-apple.com
 DOMAIN,dd-cdn.origin-apple.com.akadns.net
 DOMAIN,dejavu.apple.com
+DOMAIN,device-config.pcms.apple.com
 DOMAIN,devimages-cdn.apple.com
 DOMAIN,devstreaming-cdn.apple.com
 DOMAIN,discussionschinese.apple.com

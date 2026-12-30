@@ -1,7 +1,7 @@
 # Name: microsoft
 # Source: MetaCubeX/meta-rules-dat@sing (geosite/microsoft.json)
 # Rules: 713
-# Skipped domain_regex: 0
+# Skipped domain_regex: 1
 
 DOMAIN,aurora-customization-usw2.lithium.com
 DOMAIN,azuremigrate.download.prss.microsoft.com
