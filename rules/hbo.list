@@ -1,8 +1,9 @@
 # Name: hbo
 # Source: MetaCubeX/meta-rules-dat@sing (geosite/hbo.json)
-# Rules: 65
+# Rules: 66
 # Skipped domain_regex: 0
 
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
 DOMAIN-SUFFIX,beforeigners.com
 DOMAIN-SUFFIX,brightline.tv
 DOMAIN-SUFFIX,cinemax.com
