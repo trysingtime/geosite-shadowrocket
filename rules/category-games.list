@@ -1,6 +1,6 @@
 # Name: category-games
 # Source: MetaCubeX/meta-rules-dat@sing (geosite/category-games.json)
-# Rules: 1218
+# Rules: 1220
 # Skipped domain_regex: 4
 
 DOMAIN,a.ppy.sh
@@ -486,6 +486,7 @@ DOMAIN-SUFFIX,humblebundle.com
 DOMAIN-SUFFIX,hutpromos.com
 DOMAIN-SUFFIX,hycdn.cn
 DOMAIN-SUFFIX,hycdn.com
+DOMAIN-SUFFIX,hyhudong.com
 DOMAIN-SUFFIX,hypergryph.cn
 DOMAIN-SUFFIX,hypergryph.com
 DOMAIN-SUFFIX,hypergryph.com.cn
@@ -592,6 +593,7 @@ DOMAIN-SUFFIX,mail4399.com
 DOMAIN-SUFFIX,maimai.wahlap.com
 DOMAIN-SUFFIX,maindown4399.com
 DOMAIN-SUFFIX,makearmanotwar.com
+DOMAIN-SUFFIX,manjuu.com
 DOMAIN-SUFFIX,marioandluigidreamteam.com
 DOMAIN-SUFFIX,mariobroswii.com
 DOMAIN-SUFFIX,mariokart.cn
